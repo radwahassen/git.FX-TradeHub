@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="FX Trader API Suite" verbose="1" parallel="false">
+    <test name="API CRUD Tests">
+        <classes>
+            <class name="com.fxtradehub.tests.CounterpartyTests"/>
+            <class name="com.fxtradehub.tests.NostroAccountTests"/>
+            <class name="com.fxtradehub.tests.TradeTests"/>
+        </classes>
+    </test>
+    <test name="End-To-End API Flow">
+        <classes>
+            <class name="com.fxtradehub.tests.EndToEndTests"/>
+        </classes>
+    </test>
+    <test name="Negative Tests">
+        <classes>
+            <class name="com.fxtradehub.tests.NegativeTests"/>
+        </classes>
+    </test>
+</suite>
